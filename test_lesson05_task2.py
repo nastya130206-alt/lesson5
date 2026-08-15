@@ -20,3 +20,5 @@ def test_form_submission():
         "URL не изменился после нажатия кнопки Submit"
 
     driver.quit()
+
+    #коммит для Pull Reguest

@@ -20,3 +20,5 @@ def test_multiple_elements():
     assert "1" in first_link_text, f"Текст первой ссылки не содержит '1', найден: '{first_link_text}'"
 
     driver.quit()
+
+    #коммит для Pull Reguest
