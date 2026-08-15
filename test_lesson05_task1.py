@@ -25,3 +25,5 @@ def test_navigation():
     assert driver.current_url == original_url, f"Ожидался исходный URL: {original_url}, но получен: {driver.current_url}"
 
     driver.quit()
+
+    #коммит для Pull Reguest
